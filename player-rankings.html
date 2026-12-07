@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Top 10 MPO and FPO disc golf players in the 2026 DGPT World Standings.">
+    <title>Player Rankings | ChainTrack</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: {
+                        fairway: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#15803d',
+                            800: '#166534',
+                            900: '#14532d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-slate-50 font-sans text-slate-800 antialiased">
+    <header class="bg-fairway-900 text-white shadow-md">
+        <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-5 sm:px-6">
+            <a href="index.html" class="flex items-center gap-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-fairway-500">
+                <span class="rounded-xl bg-fairway-500 p-2 text-xl" aria-hidden="true">⛓</span>
+                <span>
+                    <span class="block text-xl font-extrabold tracking-tight">ChainTrack</span>
+                    <span class="block text-xs text-fairway-100">Player Rankings</span>
+                </span>
+            </a>
+            <a href="index.html" class="rounded-xl bg-white/10 px-4 py-2 text-sm font-semibold text-white transition hover:bg-white/20">
+                ← Back to Schedule
+            </a>
+        </div>
+    </header>
+
+    <main class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+        <section class="mb-8 rounded-3xl bg-gradient-to-br from-fairway-800 via-fairway-900 to-slate-900 p-6 text-white shadow-lg sm:p-9">
+            <p class="mb-3 inline-flex rounded-full border border-fairway-100/20 bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-fairway-100">
+                2026 DGPT World Standings
+            </p>
+            <h1 class="text-3xl font-extrabold tracking-tight sm:text-4xl">Top Disc Golf Athletes</h1>
+            <p class="mt-3 max-w-2xl text-sm leading-6 text-slate-200 sm:text-base">
+                Ranked by official DGPT World Standings points, shown separately for MPO and FPO. Points and events are included as published by DGPT.
+            </p>
+            <p class="mt-4 text-xs text-slate-300">Official standings page label: “As of 2026 Powerball Cup.” Accessed December 7, 2026.</p>
+        </section>
+
+        <div class="mb-6 rounded-2xl border border-amber-200 bg-amber-50 p-4 text-sm leading-6 text-amber-950">
+            This page shows the top 10 in each division from the DGPT World Standings, not the PDGA World Rankings. For the full current lists, use the official DGPT links below.
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-2">
+            <section class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm" aria-labelledby="mpo-title">
+                <div class="flex items-center justify-between gap-3 border-b border-slate-200 bg-white px-5 py-4">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-fairway-700">Open Division</p>
+                        <h2 id="mpo-title" class="text-xl font-extrabold text-slate-900">MPO Rankings</h2>
+                    </div>
+                    <a href="https://www.dgpt.com/full-standings/?division=MPO&amp;round_id=0" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-fairway-100 px-3 py-2 text-xs font-bold text-fairway-800 hover:bg-fairway-200">
+                        Full official list ↗
+                    </a>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
+                            <tr>
+                                <th scope="col" class="px-5 py-3">Rank</th>
+                                <th scope="col" class="px-5 py-3">Athlete</th>
+                                <th scope="col" class="px-5 py-3 text-right">Points</th>
+                                <th scope="col" class="px-5 py-3 text-right">Events</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">1</td><td class="px-5 py-3 font-semibold">G. Buhr</td><td class="px-5 py-3 text-right tabular-nums">2,467</td><td class="px-5 py-3 text-right tabular-nums">22</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">2</td><td class="px-5 py-3 font-semibold">R. Wysocki</td><td class="px-5 py-3 text-right tabular-nums">1,943</td><td class="px-5 py-3 text-right tabular-nums">18</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">3</td><td class="px-5 py-3 font-semibold">C. Heimburg</td><td class="px-5 py-3 text-right tabular-nums">1,830</td><td class="px-5 py-3 text-right tabular-nums">21</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">4</td><td class="px-5 py-3 font-semibold">A. Hammes</td><td class="px-5 py-3 text-right tabular-nums">1,576</td><td class="px-5 py-3 text-right tabular-nums">21</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">5</td><td class="px-5 py-3 font-semibold">I. Robinson</td><td class="px-5 py-3 text-right tabular-nums">1,498</td><td class="px-5 py-3 text-right tabular-nums">20</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">6</td><td class="px-5 py-3 font-semibold">N. Anttila</td><td class="px-5 py-3 text-right tabular-nums">1,410</td><td class="px-5 py-3 text-right tabular-nums">16</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">7</td><td class="px-5 py-3 font-semibold">S. Tipton</td><td class="px-5 py-3 text-right tabular-nums">1,350</td><td class="px-5 py-3 text-right tabular-nums">19</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">8</td><td class="px-5 py-3 font-semibold">A. Barela</td><td class="px-5 py-3 text-right tabular-nums">1,293</td><td class="px-5 py-3 text-right tabular-nums">20</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">9</td><td class="px-5 py-3 font-semibold">G. Babcock</td><td class="px-5 py-3 text-right tabular-nums">1,286</td><td class="px-5 py-3 text-right tabular-nums">20</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">10</td><td class="px-5 py-3 font-semibold">S. Schultz</td><td class="px-5 py-3 text-right tabular-nums">1,239</td><td class="px-5 py-3 text-right tabular-nums">19</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm" aria-labelledby="fpo-title">
+                <div class="flex items-center justify-between gap-3 border-b border-slate-200 bg-white px-5 py-4">
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-wider text-fairway-700">Women's Division</p>
+                        <h2 id="fpo-title" class="text-xl font-extrabold text-slate-900">FPO Rankings</h2>
+                    </div>
+                    <a href="https://www.dgpt.com/full-standings/?division=FPO&amp;round_id=0" target="_blank" rel="noopener noreferrer" class="rounded-lg bg-fairway-100 px-3 py-2 text-xs font-bold text-fairway-800 hover:bg-fairway-200">
+                        Full official list ↗
+                    </a>
+                </div>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm">
+                        <thead class="bg-slate-50 text-xs uppercase tracking-wide text-slate-500">
+                            <tr>
+                                <th scope="col" class="px-5 py-3">Rank</th>
+                                <th scope="col" class="px-5 py-3">Athlete</th>
+                                <th scope="col" class="px-5 py-3 text-right">Points</th>
+                                <th scope="col" class="px-5 py-3 text-right">Events</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">1</td><td class="px-5 py-3 font-semibold">O. Scoggins</td><td class="px-5 py-3 text-right tabular-nums">2,248</td><td class="px-5 py-3 text-right tabular-nums">19</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">2</td><td class="px-5 py-3 font-semibold">H. Handley</td><td class="px-5 py-3 text-right tabular-nums">2,113</td><td class="px-5 py-3 text-right tabular-nums">19</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">3</td><td class="px-5 py-3 font-semibold">S. Saarinen</td><td class="px-5 py-3 text-right tabular-nums">2,048</td><td class="px-5 py-3 text-right tabular-nums">17</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">4</td><td class="px-5 py-3 font-semibold">M. Gannon</td><td class="px-5 py-3 text-right tabular-nums">1,903</td><td class="px-5 py-3 text-right tabular-nums">18</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">5</td><td class="px-5 py-3 font-semibold">E. Salonen</td><td class="px-5 py-3 text-right tabular-nums">1,871</td><td class="px-5 py-3 text-right tabular-nums">13</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">6</td><td class="px-5 py-3 font-semibold">E. Hansen</td><td class="px-5 py-3 text-right tabular-nums">1,761</td><td class="px-5 py-3 text-right tabular-nums">19</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">7</td><td class="px-5 py-3 font-semibold">C. Allen</td><td class="px-5 py-3 text-right tabular-nums">1,664</td><td class="px-5 py-3 text-right tabular-nums">22</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">8</td><td class="px-5 py-3 font-semibold">R. Don</td><td class="px-5 py-3 text-right tabular-nums">1,407</td><td class="px-5 py-3 text-right tabular-nums">18</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">9</td><td class="px-5 py-3 font-semibold">V. Mandujano</td><td class="px-5 py-3 text-right tabular-nums">1,322</td><td class="px-5 py-3 text-right tabular-nums">14</td></tr>
+                            <tr><td class="px-5 py-3 font-extrabold text-fairway-700">10</td><td class="px-5 py-3 font-semibold">K. Mertsch</td><td class="px-5 py-3 text-right tabular-nums">1,276</td><td class="px-5 py-3 text-right tabular-nums">22</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <footer class="mt-8 flex flex-col gap-2 border-t border-slate-200 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+            <p>Source: <a class="font-semibold text-fairway-700 underline hover:text-fairway-900" href="https://www.dgpt.com/standings/" target="_blank" rel="noopener noreferrer">Disc Golf Pro Tour — Standings</a></p>
+            <a class="font-semibold text-fairway-700 hover:text-fairway-900" href="index.html">Back to ChainTrack schedule</a>
+        </footer>
+    </main>
+</body>
+</html>
